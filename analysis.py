@@ -62,7 +62,7 @@ def calculate_kpis(data):
         "total_units_sold": int(data["quantity"].sum()),
         "unique_customers": int(data["customer_id"].nunique()),
         "average_order_value": (
-            float(data.groupby("order_id")["revenue"].sum().mean())
+            float(np.mean(data.groupby("order_id")["revenue"].sum()))
             if not data.empty else 0.0
         ),
     }
