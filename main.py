@@ -2,6 +2,8 @@
 
 from pathlib import Path
 
+import pandas as pd
+
 from analysis import (
     clean_data,
     create_charts,
@@ -52,5 +54,4 @@ def main():
 
 
 if __name__ == "__main__":
-    import pandas as pd
     main()
