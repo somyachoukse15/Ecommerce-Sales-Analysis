@@ -1,49 +1,56 @@
-"""
-E-commerce Sales Data Analysis
-A beginner-friendly project using Pandas, NumPy, and Matplotlib.
-"""
+"""Run the complete e-commerce sales analysis."""
 
 from pathlib import Path
 
-import matplotlib.pyplot as plt
-import numpy as np
-import pandas as pd
+from analysis import (
+    clean_data,
+    create_charts,
+    load_data,
+    print_report,
+    save_analysis_tables,
+)
 
 
-# Project paths
-DATA_FILE = Path("data") / "sales.csv"
-
-
-def load_data():
-    """Load the sales dataset from the data folder."""
-    if not DATA_FILE.exists():
-        print(f"Dataset not found: {DATA_FILE}")
-        print("We will add the sales dataset in the next project step.")
-        return None
-
-    return pd.read_csv(DATA_FILE)
+BASE_DIR = Path(__file__).resolve().parent
+DATA_FILE = BASE_DIR / "data" / "sales.csv"
+REPORT_DIR = BASE_DIR / "reports"
 
 
 def main():
-    """Run the initial project checks."""
-    print("=" * 45)
-    print("       E-COMMERCE SALES ANALYSIS")
-    print("=" * 45)
+    print("=" * 52)
+    print("             E-COMMERCE SALES ANALYSIS")
+    print("=" * 52)
 
-    print("\nLibraries imported successfully:")
-    print(f"Pandas: {pd.__version__}")
-    print(f"NumPy: {np.__version__}")
-    print(f"Matplotlib: {plt.matplotlib.__version__}")
+    try:
+        raw_data = load_data(DATA_FILE)
+        print(f"\nDataset loaded: {len(raw_data)} rows")
+        print(f"Columns: {', '.join(raw_data.columns)}")
 
-    sales_data = load_data()
+        sales_data = clean_data(raw_data)
+        removed_rows = len(raw_data) - len(sales_data)
+        print(f"\nData cleaning complete. Rows removed: {removed_rows}")
+        print(f"Valid records: {len(sales_data)}")
 
-    if sales_data is not None:
-        print("\nDataset loaded successfully!")
-        print(f"Rows: {sales_data.shape[0]}")
-        print(f"Columns: {sales_data.shape[1]}")
-        print("\nFirst five rows:")
-        print(sales_data.head())
+        if sales_data.empty:
+            print("No valid sales records were found. Nothing to analyse.")
+            return
+
+        print_report(sales_data)
+        save_analysis_tables(sales_data, REPORT_DIR)
+        create_charts(sales_data, REPORT_DIR)
+
+        print("\n" + "=" * 52)
+        print("Analysis complete!")
+        print(f"Reports and charts saved in: {REPORT_DIR}")
+        print("=" * 52)
+
+    except FileNotFoundError:
+        print(f"Dataset file not found: {DATA_FILE}")
+        print("Make sure data/sales.csv exists in the project folder.")
+    except (ValueError, pd.errors.ParserError) as error:
+        print(f"Could not process the dataset: {error}")
 
 
 if __name__ == "__main__":
+    import pandas as pd
     main()
