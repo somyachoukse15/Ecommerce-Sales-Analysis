@@ -40,3 +40,8 @@ The analysis notebook will be available in the `notebooks/` folder. It can be op
 ## Key findings
 
 Findings will be added after the analysis is completed.
+
+
+## Dataset
+
+The `data/sales.csv` file contains 60 synthetic sample orders created for learning and demonstration. It is not real customer or company data.
