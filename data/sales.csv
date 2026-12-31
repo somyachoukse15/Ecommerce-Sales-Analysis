@@ -1,0 +1,61 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,region,payment_method
+O1001,2025-01-06,C103,Water Bottle,Accessories,4,499,East,Cash
+O1002,2025-02-11,C106,Ballpoint Pen Pack,Stationery,2,99,Central,Credit Card
+O1003,2025-03-16,C109,Bluetooth Headphones,Electronics,5,1499,South,Net Banking
+O1004,2025-04-21,C112,Coffee Mug,Accessories,3,349,West,Debit Card
+O1005,2025-05-26,C115,Desk Lamp,Furniture,1,1299,North,UPI
+O1006,2025-06-04,C118,Notebook Set,Stationery,4,199,East,Cash
+O1007,2025-01-09,C121,Wireless Mouse,Electronics,2,599,Central,Credit Card
+O1008,2025-02-14,C100,Backpack,Accessories,5,1199,South,Net Banking
+O1009,2025-03-19,C103,Office Chair,Furniture,3,5499,West,Debit Card
+O1010,2025-04-24,C106,USB-C Cable,Electronics,1,299,North,UPI
+O1011,2025-05-02,C109,Coffee Mug,Accessories,4,349,East,Cash
+O1012,2025-06-07,C112,Water Bottle,Accessories,2,499,Central,Credit Card
+O1013,2025-01-12,C115,Ballpoint Pen Pack,Stationery,5,99,South,Net Banking
+O1014,2025-02-17,C118,Bluetooth Headphones,Electronics,3,1499,West,Debit Card
+O1015,2025-03-22,C121,Backpack,Accessories,1,1199,North,UPI
+O1016,2025-04-27,C100,Desk Lamp,Furniture,4,1299,East,Cash
+O1017,2025-05-05,C103,Notebook Set,Stationery,2,199,Central,Credit Card
+O1018,2025-06-10,C106,Wireless Mouse,Electronics,5,599,South,Net Banking
+O1019,2025-01-15,C109,Water Bottle,Accessories,3,499,West,Debit Card
+O1020,2025-02-20,C112,Office Chair,Furniture,1,5499,North,UPI
+O1021,2025-03-25,C115,USB-C Cable,Electronics,4,299,East,Cash
+O1022,2025-04-03,C118,Coffee Mug,Accessories,2,349,Central,Credit Card
+O1023,2025-05-08,C121,Desk Lamp,Furniture,5,1299,South,Net Banking
+O1024,2025-06-13,C100,Ballpoint Pen Pack,Stationery,3,99,West,Debit Card
+O1025,2025-01-18,C103,Bluetooth Headphones,Electronics,1,1499,North,UPI
+O1026,2025-02-23,C106,Backpack,Accessories,4,1199,East,Cash
+O1027,2025-03-01,C109,Office Chair,Furniture,2,5499,Central,Credit Card
+O1028,2025-04-06,C112,Notebook Set,Stationery,5,199,South,Net Banking
+O1029,2025-05-11,C115,Wireless Mouse,Electronics,3,599,West,Debit Card
+O1030,2025-06-16,C118,Water Bottle,Accessories,1,499,North,UPI
+O1031,2025-01-21,C121,Ballpoint Pen Pack,Stationery,4,99,East,Cash
+O1032,2025-02-26,C100,USB-C Cable,Electronics,2,299,Central,Credit Card
+O1033,2025-03-04,C103,Coffee Mug,Accessories,5,349,South,Net Banking
+O1034,2025-04-09,C106,Desk Lamp,Furniture,3,1299,West,Debit Card
+O1035,2025-05-14,C109,Notebook Set,Stationery,1,199,North,UPI
+O1036,2025-06-19,C112,Bluetooth Headphones,Electronics,4,1499,East,Cash
+O1037,2025-01-24,C115,Backpack,Accessories,2,1199,Central,Credit Card
+O1038,2025-02-02,C118,Office Chair,Furniture,5,5499,South,Net Banking
+O1039,2025-03-07,C121,USB-C Cable,Electronics,3,299,West,Debit Card
+O1040,2025-04-12,C100,Wireless Mouse,Electronics,1,599,North,UPI
+O1041,2025-05-17,C103,Water Bottle,Accessories,4,499,East,Cash
+O1042,2025-06-22,C106,Ballpoint Pen Pack,Stationery,2,99,Central,Credit Card
+O1043,2025-01-27,C109,Bluetooth Headphones,Electronics,5,1499,South,Net Banking
+O1044,2025-02-05,C112,Coffee Mug,Accessories,3,349,West,Debit Card
+O1045,2025-03-10,C115,Desk Lamp,Furniture,1,1299,North,UPI
+O1046,2025-04-15,C118,Notebook Set,Stationery,4,199,East,Cash
+O1047,2025-05-20,C121,Wireless Mouse,Electronics,2,599,Central,Credit Card
+O1048,2025-06-25,C100,Backpack,Accessories,5,1199,South,Net Banking
+O1049,2025-01-03,C103,Office Chair,Furniture,3,5499,West,Debit Card
+O1050,2025-02-08,C106,USB-C Cable,Electronics,1,299,North,UPI
+O1051,2025-03-13,C109,Coffee Mug,Accessories,4,349,East,Cash
+O1052,2025-04-18,C112,Water Bottle,Accessories,2,499,Central,Credit Card
+O1053,2025-05-23,C115,Ballpoint Pen Pack,Stationery,5,99,South,Net Banking
+O1054,2025-06-01,C118,Bluetooth Headphones,Electronics,3,1499,West,Debit Card
+O1055,2025-01-06,C121,Backpack,Accessories,1,1199,North,UPI
+O1056,2025-02-11,C100,Desk Lamp,Furniture,4,1299,East,Cash
+O1057,2025-03-16,C103,Notebook Set,Stationery,2,199,Central,Credit Card
+O1058,2025-04-21,C106,Wireless Mouse,Electronics,5,599,South,Net Banking
+O1059,2025-05-26,C109,Water Bottle,Accessories,3,499,West,Debit Card
+O1060,2025-06-04,C112,Office Chair,Furniture,1,5499,North,UPI
